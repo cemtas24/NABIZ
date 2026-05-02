@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <clipPath id="rMask">
+      <rect x="12" y="12" width="1056" height="1326" rx="52"/>
+    </clipPath>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.06"/>
+      <stop offset="45%" stop-color="#000" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="leftStrip" x1="0" y1="0" x2="172" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080b12" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#0e121a" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#161c26" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a8a8aa" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3f4757" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="#05070c"/>
+  <g clip-path="url(#rMask)">
+    <image href='https://cdn.halktv.com.tr/news/548111.jpg' x='0' y='0' width='1080' height='1350' preserveAspectRatio='xMidYMid slice'/>
+    <rect width="1080" height="1350" fill="url(#fade)"/>
+    <path d="M36,0H172V1350H36A36 36 0 0 1 0 1314V36A36 36 0 0 1 36,0Z" fill="url(#leftStrip)"/>
+  </g>
+  <rect x="12" y="12" width="1056" height="1326" rx="52" fill="none" stroke="url(#frame)" stroke-width="2"/>
+  <path d="M36,0H172V1350H36A36 36 0 0 1 0 1314V36A36 36 0 0 1 36,0Z" fill="none" stroke="rgba(255,255,255,0.48)" stroke-width="1"/>
+  <line x1="32" y1="198" x2="140" y2="198" stroke="rgba(255,255,255,0.38)" stroke-width="1"/>
+  <line x1="32" y1="322" x2="140" y2="322" stroke="rgba(255,255,255,0.38)" stroke-width="1"/>
+  <line x1="32" y1="708" x2="140" y2="708" stroke="rgba(255,255,255,0.38)" stroke-width="1"/>
+  <circle cx="86" cy="126" r="58" fill="#07111f" stroke="rgba(255,255,255,0.82)" stroke-width="2"/>
+  <image href="/branding/image_f27d1e.png" x="41" y="80" width="90" height="90" preserveAspectRatio="xMidYMid meet"/>
+  <g transform="translate(86,520) rotate(-90)">
+    <path transform="translate(-54,-11) scale(0.95)" d="M8,0 C3.6,0 0.5,3.1 0.5,6.8c0,3.9 5.2,11.6 7.5,15.2 2.3-3.6 7.5-11.3 7.5-15.2C15.5,3.1 12.4,0 8,0z" fill="#f4f6fb"/>
+    <text x="-34" y="6" fill="#ffffff" font-size="26" font-family="Inter, Arial, sans-serif" font-weight="600" letter-spacing="0.22em">TÜRKİYE</text>
+  </g>
+  <g transform="translate(86,1018) rotate(-90)">
+    <path transform="translate(-54.15,-8) scale(0.9)" d="M2 2.5h16v12H2V2.5zm2 3.5h12m-12 3h8m-6-5.5h3.5v2.5H6z" fill="none" stroke="#d8dde8" stroke-width="1.35" stroke-linecap="round"/>
+    <text x="-30.95" y="5" fill="#f4f6fb" font-size="22" letter-spacing="0.058em" font-family="Inter, Arial, sans-serif" font-weight="500">HALK TV</text>
+  </g>
+  <circle cx="238" cy="786" r="5" fill="#e02e2e"/>
+  <text x="256" y="793" fill="#e02e2e" font-size="32" font-family="Inter, Arial, sans-serif" font-weight="700" letter-spacing="0.12em">GUNDEM</text>
+  <text x='230' y='828' fill='#ffffff' font-size='56' font-family='EB Garamond, Garamond, serif' font-weight='600'>Yunanistan sahillerinde kurallar</text><text x='230' y='892' fill='#ffffff' font-size='56' font-family='EB Garamond, Garamond, serif' font-weight='600'>baştan yazılıyor! Şezlonga,</text><text x='230' y='956' fill='#ffffff' font-size='56' font-family='EB Garamond, Garamond, serif' font-weight='600'>şemsiyeye yasak</text>
+  <text x='230' y='1048' fill='#eceef2' font-size='34' font-family='EB Garamond, Garamond, serif' font-weight='500'>Yunanistan , son yıllarda artan turist yoğunluğunun kıyı</text><text x='230' y='1094' fill='#eceef2' font-size='34' font-family='EB Garamond, Garamond, serif' font-weight='500'>ekosistemleri üzerindeki baskısını azaltmak amacıyla yeni</text><text x='230' y='1140' fill='#eceef2' font-size='34' font-family='EB Garamond, Garamond, serif' font-weight='500'>bir düzenlemeye gitti. Doğal yapısı korunması gereken</text><text x='230' y='1186' fill='#eceef2' font-size='34' font-family='EB Garamond, Garamond, serif' font-weight='500'>plajların sayısı güncellenerek 251’e çıkarıldı.…</text>
+  <line x1="230" y1="1254" x2="312" y2="1254" stroke="#e02e2e" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+# Supabase local / deploy config
+# Publishable API keys (sb_publishable_...) are not JWTs; Edge Functions JWT verify fails with 401 unless disabled or a legacy JWT anon key is used.
+
+[functions.legal-shield]
+verify_jwt = false
+
+[functions.news-summary]
+verify_jwt = false
+
+[functions.content-report]
+verify_jwt = false
+
+[functions.weather]
+verify_jwt = false
+
+[functions.agenda-duels]
+verify_jwt = false

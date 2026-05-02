@@ -1,0 +1,44 @@
+# Bulutta zamanlanmış haber çekimi (bilgisayar kapalıyken). Vercel Node ortamında Python yok;
+# bu iş akışı Ubuntu üzerinde news_scraper.py çalıştırır.
+name: News scraper (scheduled)
+
+on:
+  schedule:
+    - cron: '12 */2 * * *'
+  workflow_dispatch: {}
+
+concurrency:
+  group: news-scraper-cron
+  cancel-in-progress: true
+
+jobs:
+  run-scraper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: .
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/requirements-news-scraper.txt
+
+      - name: Install Python dependencies
+        run: pip install -r scripts/requirements-news-scraper.txt
+
+      - name: Run news scraper
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SCRAPER_CREATED_BY_USER_ID: ${{ secrets.SCRAPER_CREATED_BY_USER_ID }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          PANEL_API_GENERATE_SOCIAL_URL: ${{ secrets.PANEL_API_GENERATE_SOCIAL_URL }}
+        run: python scripts/news_scraper.py --limit 64
